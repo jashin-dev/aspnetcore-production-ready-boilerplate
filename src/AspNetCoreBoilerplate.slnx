@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/Core/Core.csproj" />
+    <Project Path="BuildingBlocks/Persistence/Persistence.csproj" />
+    <Project Path="BuildingBlocks/Shared/Shared.csproj" />
+    <Project Path="BuildingBlocks/Web/Web.csproj" />
+  </Folder>
+  <Folder Name="/Host/">
+    <Project Path="Host/AspNetCoreBoilerplate.Api/AspNetCoreBoilerplate.Api.csproj" />
+    <Project Path="Host/AspNetCoreBoilerplate.DbMigrator/AspNetCoreBoilerplate.DbMigrator.csproj" />
+    <Project Path="Host/AspNetCoreBoilerplate.Migrations.PostgreSQL/AspNetCoreBoilerplate.Migrations.PostgreSQL.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/Architecture.Tests/Architecture.Tests.csproj" />
+  </Folder>
+</Solution>
